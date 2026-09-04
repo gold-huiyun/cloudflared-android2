@@ -1,5 +1,8 @@
+# 本项目已废弃归档
+新版本地址：https://github.com/gold-huiyun/cloudflared-android-gui
 
 # Cloudflared Android Tunnel App
+
 
 一个只需粘贴 Token 即可运行 Cloudflare Tunnel 的 Android 应用（含 GitHub Actions 自动构建）。核心思路：用 `GOOS=android` 直接 `go build` 编译 cloudflared，并将其放入 `jniLibs` 作为可执行文件，前台服务调用 `cloudflared tunnel run --token <你的Token>` 即可。
 
